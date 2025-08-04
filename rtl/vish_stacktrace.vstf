@@ -1,0 +1,40 @@
+# Current time Sat Jul 26 23:04:02 2025
+# Program = vish
+# Id = "2021.1"
+# Version = "2021.01"
+# Date = "Jan 19 2021"
+# Platform = win64
+
+Exception c0000005 has occurred at address 7b4926b8. Traceback:
+# 0    0x7b4926b8: '<unknown (@0x7b4926b8)>'
+# 1    0x9eaa5d58: 'OleQueryLinkFromData + 0x3a18'
+# 2    0x9ea8be29: 'DoDragDrop + 0x1089'
+# 3    0x9eab98ec: 'Ordinal800 + 0x6fc'
+# 4    0x9eaa9097: 'GetRunningObjectTable + 0x2b37'
+# 5    0x9ea8aec7: 'DoDragDrop + 0x127'
+# 6    0x7b496799: 'Tkdnd_SafeInit + 0x14f9'
+# 7    0x7b494555: '<unknown (@0x7b494555)>'
+# 8    0x52417103: 'TclNRRunCallbacks + 0x63'
+# 9    0x7c200d9a: 'Itcl_EvalMemberCode + 0x3ba'
+# 10   0x7c201f5b: 'Itcl_ExecMethod + 0x23b'
+# 11   0x7c209a19: 'Itcl_EvalArgs + 0x1c9'
+# 12   0x7c204cf1: 'Itcl_HandleInstance + 0x2c1'
+# 13   0x52417103: 'TclNRRunCallbacks + 0x63'
+# 14   0x52418974: 'Tcl_EvalEx + 0xa34'
+# 15   0x52417f68: 'Tcl_EvalEx + 0x28'
+# 16   0x5225431a: 'Tk_BindEvent + 0x91a'
+# 17   0x5228bd41: 'TkBindEventProc + 0x291'
+# 18   0x5229c614: 'Tk_HandleEvent + 0x2f4'
+# 19   0x5229b2da: 'TkDeleteThreadExitHandler + 0x31a'
+# 20   0x524ca56d: 'Tcl_ServiceEvent + 0xed'
+# 21   0x524ca949: 'Tcl_DoOneEvent + 0xe9'
+# 22   0x5229aee5: 'Tk_MainLoop + 0x25'
+# 23   0x522dd282: 'Tk_MainEx + 0x932'
+# 24   0x401ab032: 'Mtirpc_Init + 0x23642'
+# 25   0x401adc14: 'Mtirpc_Init + 0x26224'
+# 26   0x40771eb0: 'Tclsqlite3_Init + 0x1c000'
+# 27   0x9e7be8d7: 'BaseThreadInitThunk + 0x17'
+# 28   0xa033c34c: 'RtlUserThreadStart + 0x2c'
+StackWalk failed 0
+# End of Stack Trace
+
